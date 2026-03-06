@@ -1,0 +1,42 @@
+body {
+    background: black;
+    color: white;
+    font-family: Arial;
+    text-align: center;
+    margin: 0;
+}
+
+header {
+    padding: 30px;
+}
+
+h1 {
+    color: red;
+    font-size: 40px;
+}
+
+.movies {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+
+.movie {
+    background: #111;
+    padding: 20px;
+    border: 1px solid red;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+    .movie:hover {
+        background: red;
+        transform: scale(1.1);
+    }
+
+.info {
+    margin-top: 40px;
+    padding: 20px;
+}

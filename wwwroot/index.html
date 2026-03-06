@@ -1,0 +1,117 @@
+﻿<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Scream Universe</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <nav>
+
+        <h2>SCREAM UNIVERSE</h2>
+
+        <ul>
+
+            <li onclick="scrollToSection()">Movies</li>
+            <li>Killers</li>
+            <li>Timeline</li>
+
+        </ul>
+
+    </nav>
+
+
+    <header class="hero">
+
+        <div class="hero-text">
+
+            <h1>WELCOME TO SCREAM</h1>
+
+            <p>Explore the Ghostface murders</p>
+
+            <button onclick="scrollToSection()">Explore Movies</button>
+
+        </div>
+
+    </header>
+
+
+    <section class="movies" id="movies">
+
+        <div class="movie-card" onclick="showMovie(1)">
+            <img src="images/s1.jpg">
+        </div>
+
+        <div class="movie-card" onclick="showMovie(2)">
+            <img src="images/s2.jpg">
+        </div>
+
+        <div class="movie-card" onclick="showMovie(3)">
+            <img src="images/s3.jpg">
+        </div>
+
+        <div class="movie-card" onclick="showMovie(4)">
+            <img src="images/s4.jpg">
+        </div>
+
+        <div class="movie-card" onclick="showMovie(5)">
+            <img src="images/s5.jpg">
+        </div>
+
+        <div class="movie-card" onclick="showMovie(6)">
+            <img src="images/s6.jpg">
+        </div>
+
+        <div class="movie-card" onclick="showMovie(7)">
+            <img src="images/s7.jpg">
+        </div>
+
+    </section>
+
+
+    <section class="details">
+
+        <h2 id="title">Select a Movie</h2>
+
+        <p id="story"></p>
+
+        <div class="grid">
+
+            <div>
+
+                <h3>Killer</h3>
+                <p id="killer"></p>
+
+            </div>
+
+            <div>
+
+                <h3>Cast</h3>
+                <p id="cast"></p>
+
+            </div>
+
+            <div>
+
+                <h3>Release</h3>
+                <p id="year"></p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
